@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "957871972030",
+    "firebase_url": "https://hangman-32b01-default-rtdb.firebaseio.com",
+    "project_id": "hangman-32b01",
+    "storage_bucket": "hangman-32b01.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:957871972030:android:941c01be8d0c1c2ced48ef",
+        "android_client_info": {
+          "package_name": "com.example.hangman"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCaJhpBBqiSPULe_Xl7_518aWIUoeOQrg4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
